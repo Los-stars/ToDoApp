@@ -8,12 +8,20 @@
 import UIKit
 
 class TestViewController: UIViewController {
-
+    
     override func viewDidLoad() {
         super.viewDidLoad()
-
-        // Do any additional setup after loading the view.
-    }
+        let myCheckbox = Checkbox(frame: CGRect(x: 100, y: 100, width: 40, height: 40))
+                
+        // Increase the symbol size using Configuration if needed
+        let config = UIImage.SymbolConfiguration(pointSize: 25, weight: .bold)
+        myCheckbox.setPreferredSymbolConfiguration(config, forImageIn: .normal)
+                
+        view.addSubview(myCheckbox)
+        }
+    
+    
+    
     
 
     /*

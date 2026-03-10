@@ -3,7 +3,7 @@ import UIKit
 class Checkbox: UIButton {
     
     // Images for the states
-    let checkedImage = UIImage(named: "Icon-true")
+    let checkedImage = UIImage(named: "icon-true")
     let uncheckedImage = UIImage(named: "icon-false")
     
     // Bool property to track state
@@ -39,4 +39,16 @@ class Checkbox: UIButton {
         let image = isChecked ? checkedImage : uncheckedImage
         self.setImage(image, for: .normal)
     }
+}
+
+
+struct TodoResponse: Codable {
+    let todos: [Todos]
+}
+
+struct Todos: Codable{
+    let id: Int
+    let todo: String
+    let completed: Bool
+    let userId: Int
 }
